@@ -1,0 +1,4 @@
+interface:
+  display_name: "Deploy Rokid Hermes Bridge"
+  short_description: "Deploy and verify the Rokid to Hermes bridge"
+  default_prompt: "Use $deploy-rokid-hermes-bridge to deploy this bridge safely on my Hermes host."

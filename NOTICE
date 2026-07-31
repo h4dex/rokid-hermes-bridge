@@ -1,0 +1,12 @@
+Rokid Hermes Bridge
+
+This project is based on and includes substantial portions of:
+
+  xingdongcai/rokid-hermes-bridge
+  https://github.com/xingdongcai/rokid-hermes-bridge
+  Upstream revision: 49a535826059cf8aa38c23a6b647d2a0b1ba98fd
+  Copyright (c) 2026 Harry Cai
+  Licensed under the MIT License.
+
+This repository adds beginner-oriented documentation, deployment tooling,
+configuration checks, tests, and a reusable Hermes/Codex deployment skill.

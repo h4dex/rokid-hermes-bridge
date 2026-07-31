@@ -1,0 +1,20 @@
+[Unit]
+Description=Rokid to Hermes Bridge
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=YOUR_LINUX_USER
+WorkingDirectory=/opt/rokid-hermes-bridge
+ExecStart=/opt/rokid-hermes-bridge/.venv/bin/python /opt/rokid-hermes-bridge/src/main.py
+Restart=on-failure
+RestartSec=5
+Environment=PYTHONUNBUFFERED=1
+Environment=PYTHONDONTWRITEBYTECODE=1
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target
